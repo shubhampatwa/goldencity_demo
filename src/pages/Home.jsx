@@ -157,7 +157,7 @@ function Home() {
           />
 
           {/* Floating glow orbs */}
-          <div className="absolute -top-10 -left-10 w-72 h-72 rounded-full bg-primary-500/40 blur-3xl animate-float pulse-glow" />
+          <div className="absolute -top-10 -left-10 w-72 h-72 rounded-full bg-primary-500/40 blur-3xl animate-float animate-pulse-glow" />
           <div className="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-primary-700/40 blur-3xl animate-float-slow" />
           <div className="absolute top-1/3 right-1/4 w-56 h-56 rounded-full bg-cyan-400/20 blur-3xl animate-float" />
         </div>
