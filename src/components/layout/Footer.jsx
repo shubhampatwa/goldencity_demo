@@ -4,9 +4,9 @@ import { FaDiscord } from 'react-icons/fa';
 
 function Footer() {
   return (
-    <footer className="bg-secondary-900 text-white">
+    <footer className="bg-secondary-900 dark:bg-secondary-950 text-white border-t border-secondary-800">
       <div className="container py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div>
             <h3 className="text-lg font-semibold mb-4">GoldenCity</h3>
@@ -65,16 +65,16 @@ function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-4">Connect With Us</h3>
             <div className="flex space-x-4">
-              <Link to="#" className="text-secondary-300 hover:text-white">
+              <Link to="#" aria-label="Twitter" className="text-secondary-300 hover:text-white">
                 <FiTwitter size={20} />
               </Link>
-              <Link to="#" className="text-secondary-300 hover:text-white">
+              <Link to="#" aria-label="LinkedIn" className="text-secondary-300 hover:text-white">
                 <FiLinkedin size={20} />
               </Link>
-              <Link to="#" className="text-secondary-300 hover:text-white">
+              <Link to="#" aria-label="GitHub" className="text-secondary-300 hover:text-white">
                 <FiGithub size={20} />
               </Link>
-              <Link to="#" className="text-secondary-300 hover:text-white">
+              <Link to="#" aria-label="Discord" className="text-secondary-300 hover:text-white">
                 <FaDiscord size={20} />
               </Link>
             </div>

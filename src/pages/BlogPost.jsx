@@ -4,7 +4,6 @@ import { FiClock, FiUser, FiCalendar, FiShare2, FiArrowLeft, FiTag } from 'react
 import { FaFacebook, FaTwitter, FaLinkedin } from 'react-icons/fa';
 
 function BlogPost() {
-
   const post = {
     title: 'The Future of Real Estate: Cryptocurrency Payments and Blockchain Technology',
     content: `
@@ -49,15 +48,11 @@ function BlogPost() {
   };
 
   return (
-    <div className="min-h-screen bg-secondary-50">
+    <div className="min-h-screen bg-secondary-50 dark:bg-secondary-950">
       {/* Hero Section */}
       <div className="relative h-[400px]">
-        <img
-          src={post.image}
-          alt={post.title}
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-black bg-opacity-50" />
+        <img src={post.image} alt={post.title} className="w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-black/60" />
         <div className="absolute inset-0 flex items-center">
           <div className="container">
             <motion.div
@@ -69,8 +64,8 @@ function BlogPost() {
                 <FiArrowLeft className="mr-2" />
                 Back to Blog
               </Link>
-              <h1 className="text-4xl font-bold mb-4">{post.title}</h1>
-              <div className="flex items-center text-secondary-200 space-x-6">
+              <h1 className="text-3xl sm:text-4xl font-bold mb-4">{post.title}</h1>
+              <div className="flex flex-wrap items-center text-secondary-200 gap-x-6 gap-y-2">
                 <div className="flex items-center">
                   <FiUser className="mr-2" />
                   {post.author}
@@ -92,50 +87,46 @@ function BlogPost() {
       {/* Content */}
       <div className="container py-12">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {/* Main Content */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
             className="lg:col-span-2"
           >
-            <div className="bg-white rounded-lg shadow-md p-8">
-              <div 
-                className="prose prose-lg max-w-none"
+            <div className="bg-white dark:bg-secondary-900 border border-transparent dark:border-secondary-800 rounded-lg shadow-md p-8">
+              <div
+                className="prose prose-lg dark:prose-invert max-w-none text-secondary-700 dark:text-secondary-200"
                 dangerouslySetInnerHTML={{ __html: post.content }}
               />
             </div>
           </motion.div>
 
-          {/* Sidebar */}
           <motion.div
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.4 }}
           >
             <div className="space-y-6">
-              {/* Share */}
-              <div className="bg-white rounded-lg shadow-md p-6">
-                <h3 className="text-lg font-semibold mb-4 flex items-center">
+              <div className="bg-white dark:bg-secondary-900 border border-transparent dark:border-secondary-800 rounded-lg shadow-md p-6">
+                <h3 className="text-lg font-semibold mb-4 flex items-center text-secondary-900 dark:text-white">
                   <FiShare2 className="mr-2" />
                   Share this article
                 </h3>
                 <div className="flex space-x-4">
-                  <button className="p-2 rounded-full bg-blue-100 text-blue-600 hover:bg-blue-200">
+                  <button className="p-2 rounded-full bg-blue-100 dark:bg-blue-900/40 text-blue-600 dark:text-blue-300 hover:bg-blue-200 dark:hover:bg-blue-900/60">
                     <FaFacebook size={20} />
                   </button>
-                  <button className="p-2 rounded-full bg-sky-100 text-sky-500 hover:bg-sky-200">
+                  <button className="p-2 rounded-full bg-sky-100 dark:bg-sky-900/40 text-sky-500 dark:text-sky-300 hover:bg-sky-200 dark:hover:bg-sky-900/60">
                     <FaTwitter size={20} />
                   </button>
-                  <button className="p-2 rounded-full bg-blue-100 text-blue-700 hover:bg-blue-200">
+                  <button className="p-2 rounded-full bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 hover:bg-blue-200 dark:hover:bg-blue-900/60">
                     <FaLinkedin size={20} />
                   </button>
                 </div>
               </div>
 
-              {/* Tags */}
-              <div className="bg-white rounded-lg shadow-md p-6">
-                <h3 className="text-lg font-semibold mb-4 flex items-center">
+              <div className="bg-white dark:bg-secondary-900 border border-transparent dark:border-secondary-800 rounded-lg shadow-md p-6">
+                <h3 className="text-lg font-semibold mb-4 flex items-center text-secondary-900 dark:text-white">
                   <FiTag className="mr-2" />
                   Tags
                 </h3>
@@ -143,7 +134,7 @@ function BlogPost() {
                   {post.tags.map((tag, index) => (
                     <span
                       key={index}
-                      className="px-3 py-1 bg-secondary-100 text-secondary-600 rounded-full text-sm"
+                      className="px-3 py-1 bg-secondary-100 dark:bg-secondary-800 text-secondary-600 dark:text-secondary-300 rounded-full text-sm"
                     >
                       {tag}
                     </span>

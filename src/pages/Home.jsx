@@ -13,123 +13,54 @@ function Home() {
     {
       id: 1,
       title: 'Luxury Downtown Apartment',
-      price: {
-        usd: 850000,
-        eth: 425, // Example ETH value
-      },
+      price: { usd: 850000, eth: 425 },
       location: 'Miami, FL',
       image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80',
       roi: '7.2% Annual',
-      metrics: {
-        totalInvestors: 142,
-        funded: '89%',
-        minInvestment: '$10',
-      },
+      metrics: { totalInvestors: 142, funded: '89%', minInvestment: '$10' },
       status: 'Active Investment'
     },
     {
       id: 2,
       title: 'Modern Tech District Complex',
-      price: {
-        usd: 1200000,
-        eth: 600,
-      },
+      price: { usd: 1200000, eth: 600 },
       location: 'Austin, TX',
       image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80',
       roi: '6.8% Annual',
-      metrics: {
-        totalInvestors: 203,
-        funded: '95%',
-        minInvestment: '$10',
-      },
+      metrics: { totalInvestors: 203, funded: '95%', minInvestment: '$10' },
       status: 'Almost Funded'
     },
     {
       id: 3,
       title: 'Waterfront Commercial Space',
-      price: {
-        usd: 2100000,
-        eth: 1050,
-      },
+      price: { usd: 2100000, eth: 1050 },
       location: 'Seattle, WA',
       image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80',
       roi: '7.5% Annual',
-      metrics: {
-        totalInvestors: 89,
-        funded: '45%',
-        minInvestment: '$10',
-      },
+      metrics: { totalInvestors: 89, funded: '45%', minInvestment: '$10' },
       status: 'New Listing'
     }
   ];
 
   const advantages = [
-    {
-      icon: FaChartLine,
-      title: 'Profitability',
-      description: 'Target average annual returns of 7% through strategic property investments and efficient management.'
-    },
-    {
-      icon: FaExchangeAlt,
-      title: 'Liquidity',
-      description: 'Trade your property NFTs anytime on our marketplace, providing unprecedented real estate liquidity.'
-    },
-    {
-      icon: FaLock,
-      title: 'No Hidden Fees',
-      description: 'Transparent pricing with no entry, exit, or capital gains fees. What you see is what you get.'
-    },
-    {
-      icon: FaUserCog,
-      title: 'Hassle-Free Management',
-      description: 'GoldenCity handles all property management aspects, from maintenance to tenant relations.'
-    }
+    { icon: FaChartLine, title: 'Profitability', description: 'Target average annual returns of 7% through strategic property investments and efficient management.' },
+    { icon: FaExchangeAlt, title: 'Liquidity', description: 'Trade your property NFTs anytime on our marketplace, providing unprecedented real estate liquidity.' },
+    { icon: FaLock, title: 'No Hidden Fees', description: 'Transparent pricing with no entry, exit, or capital gains fees. What you see is what you get.' },
+    { icon: FaUserCog, title: 'Hassle-Free Management', description: 'GoldenCity handles all property management aspects, from maintenance to tenant relations.' }
   ];
 
   const investmentSteps = [
-    {
-      icon: FaWallet,
-      title: 'Connect Wallet',
-      description: 'Connect your cryptocurrency wallet to GoldenCity to start investing.'
-    },
-    {
-      icon: FaStore,
-      title: 'Choose Property',
-      description: 'Browse our marketplace and select properties that match your investment goals.'
-    },
-    {
-      icon: FaMoneyBillWave,
-      title: 'Receive Returns',
-      description: 'Collect monthly rental returns directly to your connected wallet.'
-    },
-    {
-      icon: FaExchangeAlt,
-      title: 'Flexible Exit',
-      description: 'Sell your property NFTs whenever you want through our marketplace.'
-    }
+    { icon: FaWallet, title: 'Connect Wallet', description: 'Connect your cryptocurrency wallet to GoldenCity to start investing.' },
+    { icon: FaStore, title: 'Choose Property', description: 'Browse our marketplace and select properties that match your investment goals.' },
+    { icon: FaMoneyBillWave, title: 'Receive Returns', description: 'Collect monthly rental returns directly to your connected wallet.' },
+    { icon: FaExchangeAlt, title: 'Flexible Exit', description: 'Sell your property NFTs whenever you want through our marketplace.' }
   ];
 
   const howItWorks = [
-    {
-      icon: FaCoins,
-      title: 'Tokenization',
-      description: 'Properties are divided into $10 NFT tokens, making real estate investment accessible to everyone.'
-    },
-    {
-      icon: SiEthereum,
-      title: 'Purchase NFTs',
-      description: 'Buy property NFTs using cryptocurrency, becoming a fractional owner of the property.'
-    },
-    {
-      icon: FaMoneyBillWave,
-      title: 'Monthly Returns',
-      description: 'Receive your share of rental income directly to your wallet each month.'
-    },
-    {
-      icon: FaExchangeAlt,
-      title: 'Flexible Trading',
-      description: 'Hold for passive income or sell your NFTs on our marketplace at any time.'
-    }
+    { icon: FaCoins, title: 'Tokenization', description: 'Properties are divided into $10 NFT tokens, making real estate investment accessible to everyone.' },
+    { icon: SiEthereum, title: 'Purchase NFTs', description: 'Buy property NFTs using cryptocurrency, becoming a fractional owner of the property.' },
+    { icon: FaMoneyBillWave, title: 'Monthly Returns', description: 'Receive your share of rental income directly to your wallet each month.' },
+    { icon: FaExchangeAlt, title: 'Flexible Trading', description: 'Hold for passive income or sell your NFTs on our marketplace at any time.' }
   ];
 
   const categories = [
@@ -181,77 +112,154 @@ function Home() {
     {
       title: 'General Information',
       questions: [
-        {
-          question: "What is GoldenCity?",
-          answer: "GoldenCity is an innovative investment project dedicated to real estate. We allow clients to invest as little as $10 in investment properties, with the aim of building up regular income and/or savings."
-        },
-        {
-          question: "I want to buy NFTs, what payment methods are accepted?",
-          answer: "You can use various payment methods such as Metamask, Phantom wallet, OKX wallet, Trust wallet, etc."
-        },
-        {
-          question: "What is the marketplace, or secondary market?",
-          answer: "The GoldenCity Marketplace is our platform that allows GoldenCity community members to buy and sell NFTs among themselves.  It is the equivalent of a secondary market where investors can buy and sell NFTs among themselves. We may also cooperate with other marketplaces to allow anyone to choose their preferred marketplace."
-        },
-        {
-          question: "I sell or buy NFTs during the month. Who receives the rental income for the current month?",
-          answer: "The rental income is paid to the investor who owns the NFTs on the day the royalties are paid."
-        },
-        {
-          question: "Are transactions on the platform secure?",
-          answer: "GoldenCity uses the most advanced technical means to ensure the confidentiality and security of transactions on the platform. "
-        }
+        { question: "What is GoldenCity?", answer: "GoldenCity is an innovative investment project dedicated to real estate. We allow clients to invest as little as $10 in investment properties, with the aim of building up regular income and/or savings." },
+        { question: "I want to buy NFTs, what payment methods are accepted?", answer: "You can use various payment methods such as Metamask, Phantom wallet, OKX wallet, Trust wallet, etc." },
+        { question: "What is the marketplace, or secondary market?", answer: "The GoldenCity Marketplace is our platform that allows GoldenCity community members to buy and sell NFTs among themselves.  It is the equivalent of a secondary market where investors can buy and sell NFTs among themselves. We may also cooperate with other marketplaces to allow anyone to choose their preferred marketplace." },
+        { question: "I sell or buy NFTs during the month. Who receives the rental income for the current month?", answer: "The rental income is paid to the investor who owns the NFTs on the day the royalties are paid." },
+        { question: "Are transactions on the platform secure?", answer: "GoldenCity uses the most advanced technical means to ensure the confidentiality and security of transactions on the platform. " }
       ]
     }
   ];
 
   const toggleSection = (sectionTitle, questionIndex) => {
-    setOpenSections(prev => ({
+    setOpenSections((prev) => ({
       ...prev,
       [`${sectionTitle}-${questionIndex}`]: !prev[`${sectionTitle}-${questionIndex}`]
     }));
   };
 
   return (
-    <div className="space-y-16">
+    <div className="space-y-16 sm:space-y-20">
       {/* Hero Section */}
-      <section className="relative h-[600px] flex items-center justify-center">
+      <section className="relative h-[88vh] min-h-[560px] max-h-[820px] flex items-center justify-center overflow-hidden">
+        {/* Background image with slow Ken-Burns zoom */}
         <div className="absolute inset-0 overflow-hidden">
-          <img
-            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80"
-            alt="Hero background"
-            className="w-full h-full object-cover"
+          <div className="absolute inset-0 animate-slow-zoom will-change-transform">
+            <img
+              src={`${process.env.PUBLIC_URL}/hero-bg.jpg`}
+              alt="Skyline at golden hour"
+              className="w-full h-full object-cover"
+              loading="eager"
+            />
+          </div>
+
+          {/* Animated gradient overlay */}
+          <div className="absolute inset-0 hero-gradient" />
+
+          {/* Subtle grid pattern */}
+          <div
+            className="absolute inset-0 opacity-[0.08] mix-blend-overlay"
+            style={{
+              backgroundImage:
+                'linear-gradient(to right, rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.5) 1px, transparent 1px)',
+              backgroundSize: '48px 48px',
+            }}
           />
-          <div className="absolute inset-0 bg-black bg-opacity-50" />
+
+          {/* Floating glow orbs */}
+          <div className="absolute -top-10 -left-10 w-72 h-72 rounded-full bg-primary-500/40 blur-3xl animate-float pulse-glow" />
+          <div className="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-primary-700/40 blur-3xl animate-float-slow" />
+          <div className="absolute top-1/3 right-1/4 w-56 h-56 rounded-full bg-cyan-400/20 blur-3xl animate-float" />
         </div>
-        
-        <div className="relative container text-center text-white space-y-8">
-          <motion.h1 
-            className="text-5xl font-bold"
-            initial={{ opacity: 0, y: 20 }}
+
+        <div className="relative container text-center text-white space-y-6 sm:space-y-8 px-4">
+          <motion.span
+            className="inline-block px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/15 backdrop-blur border border-white/20"
+            initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            Invest and Trade in Real Estate with Cryptocurrency
-          </motion.h1>
-          <motion.p 
-            className="text-xl max-w-2xl mx-auto"
-            initial={{ opacity: 0, y: 20 }}
+            ✨ Tokenized real estate, starting at $10
+          </motion.span>
+
+          <motion.h1
+            className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight leading-tight"
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            transition={{ duration: 0.7, delay: 0.1 }}
+          >
+            Invest and Trade in Real Estate
+            <br className="hidden sm:block" />
+            <span className="bg-gradient-to-r from-primary-300 via-primary-100 to-white bg-clip-text text-transparent">
+              {' '}with Cryptocurrency
+            </span>
+          </motion.h1>
+
+          <motion.p
+            className="text-base sm:text-lg lg:text-xl max-w-2xl mx-auto text-white/90"
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.25 }}
           >
             Own fractional shares of premium properties through NFTs. Start investing with as little as $10.
           </motion.p>
+
+          <motion.div
+            className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center pt-2"
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.4 }}
+          >
+            <Link
+              to="/properties"
+              className="inline-flex items-center justify-center px-6 py-3 rounded-md bg-primary-600 hover:bg-primary-700 text-white font-medium shadow-lg shadow-primary-900/30 transition-transform hover:-translate-y-0.5"
+            >
+              Browse Properties
+              <FiArrowRight className="ml-2" />
+            </Link>
+            <button
+              className="inline-flex items-center justify-center px-6 py-3 rounded-md bg-white/10 hover:bg-white/20 text-white font-medium backdrop-blur border border-white/25 transition-transform hover:-translate-y-0.5"
+            >
+              <FaWallet className="mr-2" />
+              Connect Wallet
+            </button>
+          </motion.div>
+
+          {/* Stats strip */}
+          <motion.div
+            className="grid grid-cols-3 gap-4 sm:gap-8 max-w-2xl mx-auto pt-6 sm:pt-10"
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.55 }}
+          >
+            {[
+              { value: '$24M+', label: 'Invested' },
+              { value: '12k+', label: 'Investors' },
+              { value: '7.2%', label: 'Avg. ROI' },
+            ].map((s) => (
+              <div key={s.label} className="text-center">
+                <div className="text-2xl sm:text-3xl font-bold">{s.value}</div>
+                <div className="text-xs sm:text-sm text-white/75">{s.label}</div>
+              </div>
+            ))}
+          </motion.div>
         </div>
+
+        {/* Scroll indicator (hidden on mobile to avoid overlap with stats) */}
+        <motion.div
+          className="hidden md:block absolute bottom-6 left-1/2 -translate-x-1/2 text-white/80"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.2 }}
+        >
+          <motion.div
+            className="w-6 h-10 rounded-full border-2 border-white/60 flex justify-center pt-1.5"
+            animate={{ y: [0, 6, 0] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+          >
+            <div className="w-1 h-2 rounded-full bg-white/80" />
+          </motion.div>
+        </motion.div>
       </section>
+
       {/* Investment Steps */}
       <section className="container">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">Start Investing in Minutes</h2>
-          <p className="text-secondary-600">Your journey to crypto-powered real estate investment</p>
+          <h2 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">Start Investing in Minutes</h2>
+          <p className="text-secondary-600 dark:text-secondary-300">Your journey to crypto-powered real estate investment</p>
         </div>
-        
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           {investmentSteps.map((step, index) => (
             <motion.div
               key={index}
@@ -259,15 +267,15 @@ function Home() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.2 }}
+              transition={{ delay: index * 0.15 }}
             >
-              <div className="bg-white p-6 rounded-lg shadow-md text-center">
-                <div className="bg-primary-50 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <step.icon className="text-2xl text-primary-600" />
+              <div className="bg-white dark:bg-secondary-900 p-6 rounded-lg shadow-md hover:shadow-xl text-center border border-transparent dark:border-secondary-800 hover:-translate-y-1 transition-all duration-300">
+                <div className="bg-primary-50 dark:bg-primary-950/50 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <step.icon className="text-2xl text-primary-600 dark:text-primary-400" />
                 </div>
-                <div className="text-primary-600 text-2xl font-bold mb-4">Step {index + 1}</div>
-                <h3 className="text-xl font-semibold mb-2">{step.title}</h3>
-                <p className="text-secondary-600">{step.description}</p>
+                <div className="text-primary-600 dark:text-primary-400 text-2xl font-bold mb-4">Step {index + 1}</div>
+                <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">{step.title}</h3>
+                <p className="text-secondary-600 dark:text-secondary-300">{step.description}</p>
               </div>
             </motion.div>
           ))}
@@ -275,28 +283,31 @@ function Home() {
       </section>
 
       {/* How It Works */}
-      <section className="bg-secondary-900 text-white py-16">
-        <div className="container">
+      <section className="relative py-16 bg-gradient-to-br from-primary-50 via-white to-primary-50 dark:from-secondary-950 dark:via-secondary-900 dark:to-secondary-950 border-y border-secondary-200 dark:border-secondary-800 overflow-hidden">
+        <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-primary-300/30 dark:bg-primary-600/20 blur-3xl" />
+        <div className="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-primary-400/20 dark:bg-primary-800/20 blur-3xl" />
+
+        <div className="container relative">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">How GoldenCity Works</h2>
-            <p className="text-secondary-300">Understanding our tokenized real estate platform</p>
+            <h2 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">How GoldenCity Works</h2>
+            <p className="text-secondary-600 dark:text-secondary-300">Understanding our tokenized real estate platform</p>
           </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {howItWorks.map((item, index) => (
               <motion.div
                 key={index}
-                className="bg-secondary-800 p-6 rounded-lg"
+                className="bg-white/80 dark:bg-secondary-900/80 backdrop-blur p-6 rounded-lg border border-secondary-200 dark:border-secondary-700/50 hover:border-primary-400 dark:hover:border-primary-500/50 hover:-translate-y-1 hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: index * 0.2 }}
+                transition={{ delay: index * 0.15 }}
               >
                 <div className="bg-primary-600 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                   <item.icon className="text-2xl text-white" />
                 </div>
-                <h3 className="text-xl font-semibold mb-2 text-center">{item.title}</h3>
-                <p className="text-secondary-300 text-center">{item.description}</p>
+                <h3 className="text-xl font-semibold mb-2 text-center text-secondary-900 dark:text-white">{item.title}</h3>
+                <p className="text-secondary-600 dark:text-secondary-300 text-center">{item.description}</p>
               </motion.div>
             ))}
           </div>
@@ -306,58 +317,58 @@ function Home() {
       {/* Featured Properties */}
       <section className="container">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">Featured Investment Opportunities</h2>
-          <p className="text-secondary-600">Curated properties with verified returns and immediate tokenization</p>
+          <h2 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">Featured Investment Opportunities</h2>
+          <p className="text-secondary-600 dark:text-secondary-300">Curated properties with verified returns and immediate tokenization</p>
         </div>
-        
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {featuredProperties.map((property, index) => (
             <motion.div
               key={property.id}
-              className="card group"
+              className="card group bg-white dark:bg-secondary-900 border border-transparent dark:border-secondary-800 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.2 }}
+              transition={{ delay: index * 0.15 }}
             >
-              <div className="relative h-48">
+              <div className="relative h-48 overflow-hidden">
                 <img
                   src={property.image}
                   alt={property.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
-                <div className="absolute top-4 right-4 bg-white px-3 py-1 rounded-full text-primary-600 font-semibold">
+                <div className="absolute top-4 right-4 bg-white dark:bg-secondary-800 px-3 py-1 rounded-full text-primary-600 dark:text-primary-300 font-semibold text-sm">
                   {property.status}
                 </div>
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-semibold mb-2">{property.title}</h3>
-                <p className="text-secondary-600 mb-4">{property.location}</p>
-                
+                <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">{property.title}</h3>
+                <p className="text-secondary-600 dark:text-secondary-400 mb-4">{property.location}</p>
+
                 <div className="flex justify-between items-center mb-4">
                   <div>
-                    <p className="text-sm text-secondary-500">Price</p>
-                    <p className="font-semibold">${property.price.usd.toLocaleString()}</p>
-                    <p className="text-sm text-primary-600">{property.price.eth} ETH</p>
+                    <p className="text-sm text-secondary-500 dark:text-secondary-400">Price</p>
+                    <p className="font-semibold text-secondary-900 dark:text-white">${property.price.usd.toLocaleString()}</p>
+                    <p className="text-sm text-primary-600 dark:text-primary-400">{property.price.eth} ETH</p>
                   </div>
                   <div className="text-right">
-                    <p className="text-sm text-secondary-500">ROI</p>
-                    <p className="font-semibold text-green-600">{property.roi}</p>
+                    <p className="text-sm text-secondary-500 dark:text-secondary-400">ROI</p>
+                    <p className="font-semibold text-green-600 dark:text-green-400">{property.roi}</p>
                   </div>
                 </div>
 
                 <div className="space-y-2 mb-4">
                   <div className="flex justify-between text-sm">
-                    <span className="text-secondary-600">Total Investors</span>
-                    <span className="font-medium">{property.metrics.totalInvestors}</span>
+                    <span className="text-secondary-600 dark:text-secondary-400">Total Investors</span>
+                    <span className="font-medium text-secondary-900 dark:text-secondary-100">{property.metrics.totalInvestors}</span>
                   </div>
                   <div className="flex justify-between text-sm">
-                    <span className="text-secondary-600">Funded</span>
-                    <span className="font-medium">{property.metrics.funded}</span>
+                    <span className="text-secondary-600 dark:text-secondary-400">Funded</span>
+                    <span className="font-medium text-secondary-900 dark:text-secondary-100">{property.metrics.funded}</span>
                   </div>
                   <div className="flex justify-between text-sm">
-                    <span className="text-secondary-600">Min Investment</span>
-                    <span className="font-medium">{property.metrics.minInvestment}</span>
+                    <span className="text-secondary-600 dark:text-secondary-400">Min Investment</span>
+                    <span className="font-medium text-secondary-900 dark:text-secondary-100">{property.metrics.minInvestment}</span>
                   </div>
                 </div>
 
@@ -375,71 +386,72 @@ function Home() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="bg-secondary-50 pt-16">
+      <section className="bg-secondary-50 dark:bg-secondary-900/40 py-16">
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Why Choose GoldenCity</h2>
-            <p className="text-secondary-600">Experience the future of real estate investment</p>
+            <h2 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">Why Choose GoldenCity</h2>
+            <p className="text-secondary-600 dark:text-secondary-300">Experience the future of real estate investment</p>
           </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {advantages.map((advantage, index) => (
               <motion.div
                 key={index}
-                className="bg-white p-6 rounded-lg shadow-md text-center"
+                className="bg-white dark:bg-secondary-900 p-6 rounded-lg shadow-md text-center border border-transparent dark:border-secondary-800 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: index * 0.2 }}
+                transition={{ delay: index * 0.15 }}
               >
-                <advantage.icon className="text-4xl text-primary-600 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold mb-2">{advantage.title}</h3>
-                <p className="text-secondary-600">{advantage.description}</p>
+                <advantage.icon className="text-4xl text-primary-600 dark:text-primary-400 mx-auto mb-4" />
+                <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">{advantage.title}</h3>
+                <p className="text-secondary-600 dark:text-secondary-300">{advantage.description}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
-      
+
       {/* CTA Section */}
       <section className="container">
-        <div className="bg-primary-600 rounded-2xl p-8 md:p-12 text-white text-center">
-          <h2 className="text-3xl font-bold mb-4">Ready to Start Investing?</h2>
-          <p className="text-lg mb-8 max-w-2xl mx-auto">
-            Join thousands of investors already earning passive income through tokenized real estate.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              to="/properties"
-              className="btn bg-white text-primary-600 hover:bg-primary-50"
-            >
-              Browse Properties
-            </Link>
-            <button
-              className="btn bg-primary-700 hover:bg-primary-800"
-            >
-              <FaWallet className="mr-2" />
-              Connect Wallet
-            </button>
+        <div className="relative overflow-hidden bg-gradient-to-br from-primary-600 via-primary-700 to-primary-900 rounded-2xl p-8 md:p-12 text-white text-center shadow-2xl">
+          <div className="absolute -top-10 -right-10 w-60 h-60 rounded-full bg-white/10 blur-3xl" />
+          <div className="absolute -bottom-10 -left-10 w-60 h-60 rounded-full bg-cyan-400/20 blur-3xl" />
+          <div className="relative">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Start Investing?</h2>
+            <p className="text-base sm:text-lg mb-8 max-w-2xl mx-auto text-white/90">
+              Join thousands of investors already earning passive income through tokenized real estate.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link
+                to="/properties"
+                className="btn bg-white text-primary-600 hover:bg-primary-50"
+              >
+                Browse Properties
+              </Link>
+              <button className="btn bg-primary-800/80 hover:bg-primary-900 border border-white/20">
+                <FaWallet className="mr-2" />
+                Connect Wallet
+              </button>
+            </div>
           </div>
         </div>
       </section>
-      
+
       {/* Blog */}
-      <div className="container bg-white py-24">
+      <div className="container py-12 sm:py-20">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           className="text-center max-w-3xl mx-auto mb-12"
         >
-          <h1 className="text-3xl font-bold mb-4">Latest Insights</h1>
-          <p className="text-secondary-600">
+          <h2 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">Latest Insights</h2>
+          <p className="text-secondary-600 dark:text-secondary-300">
             Stay informed with our latest articles and market analysis
           </p>
         </motion.div>
 
-        {/* Blog Posts Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {blogPosts.map((post, index) => (
             <motion.article
               key={post.id}
@@ -447,27 +459,27 @@ function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="bg-white rounded-lg shadow-md overflow-hidden"
+              className="bg-white dark:bg-secondary-900 rounded-lg shadow-md overflow-hidden border border-transparent dark:border-secondary-800 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
             >
               <Link to={`/blog/${post.slug}`}>
-                <div className="relative h-48">
+                <div className="relative h-48 overflow-hidden">
                   <img
                     src={post.image}
                     alt={post.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-4 right-4 bg-white px-3 py-1 rounded-full text-sm font-medium text-primary-600">
-                    {categories.find(c => c.id === post.category)?.name}
+                  <div className="absolute top-4 right-4 bg-white dark:bg-secondary-800 px-3 py-1 rounded-full text-sm font-medium text-primary-600 dark:text-primary-300">
+                    {categories.find((c) => c.id === post.category)?.name}
                   </div>
                 </div>
                 <div className="p-6">
-                  <h2 className="text-xl font-semibold mb-3 hover:text-primary-600 transition-colors">
+                  <h2 className="text-xl font-semibold mb-3 text-secondary-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400 transition-colors">
                     {post.title}
                   </h2>
-                  <p className="text-secondary-600 mb-4">
+                  <p className="text-secondary-600 dark:text-secondary-300 mb-4">
                     {post.excerpt}
                   </p>
-                  <div className="flex items-center text-sm text-secondary-500">
+                  <div className="flex items-center text-sm text-secondary-500 dark:text-secondary-400">
                     <FiUser className="mr-2" />
                     <span className="mr-4">{post.author}</span>
                     <FiClock className="mr-2" />
@@ -488,24 +500,24 @@ function Home() {
           className="max-w-3xl mx-auto"
         >
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Frequently Asked Questions</h2>
-            <p className="text-secondary-600">Find answers to common questions about our platform, cryptocurrency payments, and real estate investment.</p>
+            <h2 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">Frequently Asked Questions</h2>
+            <p className="text-secondary-600 dark:text-secondary-300">Find answers to common questions about our platform, cryptocurrency payments, and real estate investment.</p>
           </div>
           <div className="space-y-8">
             {faqSections.map((section, sectionIndex) => (
-              <div key={sectionIndex} className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="divide-y divide-secondary-100">
+              <div key={sectionIndex} className="bg-white dark:bg-secondary-900 rounded-lg shadow-md overflow-hidden border border-transparent dark:border-secondary-800">
+                <div className="divide-y divide-secondary-100 dark:divide-secondary-800">
                   {section.questions.map((item, questionIndex) => (
                     <div key={questionIndex} className="p-6">
                       <button
-                        className="w-full flex justify-between items-center text-left"
+                        className="w-full flex justify-between items-center text-left text-secondary-900 dark:text-white"
                         onClick={() => toggleSection(section.title, questionIndex)}
                       >
                         <span className="font-medium">{item.question}</span>
                         {openSections[`${section.title}-${questionIndex}`] ? (
-                          <FiChevronUp className="flex-shrink-0 ml-4" />
+                          <FiChevronUp className="flex-shrink-0 ml-4 text-primary-600 dark:text-primary-400" />
                         ) : (
-                          <FiChevronDown className="flex-shrink-0 ml-4" />
+                          <FiChevronDown className="flex-shrink-0 ml-4 text-primary-600 dark:text-primary-400" />
                         )}
                       </button>
                       <AnimatePresence>
@@ -517,7 +529,7 @@ function Home() {
                             transition={{ duration: 0.3 }}
                             className="overflow-hidden"
                           >
-                            <p className="mt-4 text-secondary-600">
+                            <p className="mt-4 text-secondary-600 dark:text-secondary-300">
                               {item.answer}
                             </p>
                           </motion.div>
@@ -531,15 +543,13 @@ function Home() {
           </div>
         </motion.div>
       </section>
-      
+
       {/* Discord CTA */}
-      <section className="py-12 bg-primary-900">
+      <section className="py-12 bg-primary-900 dark:bg-primary-950">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="lg:grid lg:grid-cols-2 lg:gap-8 items-center">
             <div>
-              <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-                Join Our Community
-              </h2>
+              <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Join Our Community</h2>
               <p className="mt-4 text-lg text-primary-100">
                 Connect with other crypto real estate investors, share insights, and get early access to new properties.
               </p>
@@ -553,9 +563,7 @@ function Home() {
                     </div>
                   </div>
                   <div className="ml-4">
-                    <dt className="text-lg leading-6 font-medium text-white">
-                      10,000+ Members
-                    </dt>
+                    <dt className="text-lg leading-6 font-medium text-white">10,000+ Members</dt>
                     <dd className="mt-2 text-base text-primary-100">
                       Join a growing community of crypto-savvy real estate investors
                     </dd>
@@ -571,9 +579,7 @@ function Home() {
                     </div>
                   </div>
                   <div className="ml-4">
-                    <dt className="text-lg leading-6 font-medium text-white">
-                      Weekly Events
-                    </dt>
+                    <dt className="text-lg leading-6 font-medium text-white">Weekly Events</dt>
                     <dd className="mt-2 text-base text-primary-100">
                       Educational webinars, market updates, and networking sessions
                     </dd>
@@ -583,11 +589,9 @@ function Home() {
             </div>
 
             <div className="mt-12 lg:mt-0 flex justify-center">
-              <div className="bg-white rounded-lg shadow-xl p-8 max-w-sm w-full">
-                <h3 className="text-2xl font-bold text-gray-900 text-center mb-6">
-                  Join Discord
-                </h3>
-                <p className="text-gray-500 text-center mb-8">
+              <div className="bg-white dark:bg-secondary-900 rounded-lg shadow-xl p-8 max-w-sm w-full">
+                <h3 className="text-2xl font-bold text-gray-900 dark:text-white text-center mb-6">Join Discord</h3>
+                <p className="text-gray-500 dark:text-secondary-300 text-center mb-8">
                   Get instant access to our community and start connecting with other investors
                 </p>
                 <a
@@ -598,9 +602,9 @@ function Home() {
                 >
                   Join Now
                 </a>
-                <p className="mt-4 text-sm text-gray-500 text-center">
+                <p className="mt-4 text-sm text-gray-500 dark:text-secondary-400 text-center">
                   Already a member?{' '}
-                  <a href="https://discord.gg/GoldenCity" className="text-indigo-600 hover:text-indigo-500">
+                  <a href="https://discord.gg/GoldenCity" className="text-indigo-600 dark:text-indigo-400 hover:text-indigo-500">
                     Sign in
                   </a>
                 </p>

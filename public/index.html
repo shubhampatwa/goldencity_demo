@@ -7,8 +7,18 @@
     <link rel="icon" href="favicon.ico" />
     <link href='https://fonts.googleapis.com/css?family=Jost' rel='stylesheet'>
     <script>navigator.serviceWorker.register("/service-worker.js")</script> 
-    <link rel="manifest" href="/manifest.json" />  
+    <link rel="manifest" href="/manifest.json" />
     <title>GoldenCity</title>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('goldencity-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored === 'dark' || (!stored && prefersDark);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) { /* no-op */ }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
